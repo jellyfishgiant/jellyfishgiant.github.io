@@ -42,16 +42,16 @@
             {{ page.subtitle_prefix | default: "a collection of images curated by" }} Pat
         </p>
         <nav>
-            {% if page.page_id == 'home' %}
-            <a href="/" class="nav-link active">HOME</a>
+            {% if page.page_id == 'moodboard' %}
+            <a href="/" class="nav-link active">MOOD BOARD</a>
             {% else %}
-            <a href="/" class="nav-link">HOME</a>
+            <a href="/" class="nav-link">MOOD BOARD</a>
             {% endif %}
             <span class="nav-divider">/</span>
-            {% if page.page_id == 'moodboard' %}
-            <a href="/moodboard/" class="nav-link active">MOOD BOARD</a>
+            {% if page.page_id == 'photographs' %}
+            <a href="/photographs/" class="nav-link active">PHOTOGRAPHS</a>
             {% else %}
-            <a href="/moodboard/" class="nav-link">MOOD BOARD</a>
+            <a href="/photographs/" class="nav-link">PHOTOGRAPHS</a>
             {% endif %}
             <span class="nav-divider">/</span>
             {% if page.page_id == 'blog' %}

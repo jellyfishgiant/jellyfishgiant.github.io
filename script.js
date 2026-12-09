@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 );
 
             // Always sort by filename first for a predictable base order.
-            // This is what the home page uses (data-shuffle="false") — name files
+            // This is what the photographs page uses (data-shuffle="false") — name files
             // 01-, 02-, 03- etc. to control the display order.
             items.sort((a, b) => a.path.localeCompare(b.path, undefined, { numeric: true }));
 
@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 return;
             }
 
-            // Mood board reshuffles every visit; home page stays in sorted order.
+            // Mood board reshuffles every visit; photographs page stays in sorted order.
             if (shouldShuffle) shuffleArray(imageFiles);
 
             imageFiles.forEach(imageUrl => {

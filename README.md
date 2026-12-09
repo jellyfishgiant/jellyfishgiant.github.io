@@ -49,15 +49,16 @@ I drop it into the repo and push. Start to finish:
 
 | File / folder        | What it is                                               |
 |----------------------|----------------------------------------------------------|
-| `index.html`         | The home page (my photography)                           |
-| `moodboard/`         | The mood board page                                      |
+| `index.html`         | The home page (the mood board)                           |
+| `photographs/`       | The photographs page (my photography)                    |
+| `moodboard/`         | Old mood board URL — just redirects to the home page     |
 | `blog/`              | The blog listing page                                    |
 | `info/`              | The info / about page                                    |
 | `_posts/`            | All blog articles live here as `.md` files               |
 | `_layouts/`          | Page templates (shared header, nav, post wrapper)        |
 | `styles.css`         | All the styling for the whole site                       |
 | `script.js`          | Loads the photos, shuffling, blog scroll behavior        |
-| `photos/`            | Home page photos go here                                 |
+| `photos/`            | Photographs page photos go here                          |
 | `images/`            | Mood board photos + blog post images                     |
 | `_config.yml`        | Jekyll settings (don't usually need to touch this)       |
 | `CNAME`              | Connects the site to the patasonic.com domain            |
@@ -94,7 +95,7 @@ I can do this myself without Claude:
    ```
 4. Commit and push in GitHub Desktop.
 
-### Add / change photos on the HOME page
+### Add / change photos on the PHOTOGRAPHS page
 
 1. Drop the photos into the `photos/` folder.
 2. **Name them with number prefixes to control the order**, e.g. `01-sunset.jpg`,
@@ -113,7 +114,7 @@ I can do this myself without Claude:
 
 ## Good-to-know quirks (so I don't panic later)
 
-- **The home page shows "Nothing here yet" when the `photos/` folder is empty.**
+- **The photographs page shows "Nothing here yet" when the `photos/` folder is empty.**
   That's normal, not broken — just add photos.
 
 - **Photos load straight from GitHub, not the built site.** The `images/` folder is
